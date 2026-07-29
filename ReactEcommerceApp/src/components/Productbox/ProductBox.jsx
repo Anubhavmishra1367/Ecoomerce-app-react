@@ -4,7 +4,7 @@ import boxImg1 from '../../assets/boxImg1.png'
 import boxImg2 from '../../assets/boxImg2.png'
 import boxImg3 from '../../assets/boxImg3.png'
 import boxImg4 from '../../assets/boxImg4.png'
-import boxImg5 from '../../assets/boxImg5.png'
+import boxImg5 from "../../assets/BoxImg5.png";
 
 function ProductBox() {
   return (
