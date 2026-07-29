@@ -5,7 +5,7 @@ import { Routes, Route } from 'react-router-dom';
 import Navbar from "./components/Navbar/Navbar";
 import HeroSection from "./components/HeroSection/HeroSection";
 import CategoryList from "./components/Categorylist/CategoryList";
-import ProductBox from "./components/ProductBox/ProductBox";
+import ProductBox from "./components/Productbox/ProductBox";
 import TrendingSection from "./components/TrendingSection/TrendingSection";
 import Subscribe from "./components/SubscribeSection/Subscribe";
 import CollectionCards from "./components/CollectionCards/CollectionCards";
